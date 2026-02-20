@@ -1,0 +1,27 @@
+{
+  "scenario_id": "s01_easy",
+  "difficulty": "easy",
+  "expected_commit_count": 2,
+  "intended_commits": [
+    {
+      "id": "add_logging_and_types",
+      "files": [
+        "src/example.py"
+      ],
+      "line_matchers": [
+        "logging",
+        ": int"
+      ]
+    },
+    {
+      "id": "add_multiply_feature",
+      "files": [
+        "src/example.py"
+      ],
+      "line_matchers": [
+        "def multiply"
+      ]
+    }
+  ],
+  "requires_green_history": false
+}
