@@ -1,10 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Commit Benchmark Report</title>
+<meta charset="UTF-8">
+<title>Commit Curation Benchmark Report</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem; color: #333; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  h3 { font-size: 1rem; margin-top: 1.5rem; color: #555; }
+  table { border-collapse: collapse; margin-top: 0.75rem; }
+  th, td { border: 1px solid #ddd; padding: 0.45rem 0.75rem; text-align: left; white-space: nowrap; }
+  th { background: #f5f5f5; font-weight: 600; }
+  .cov { text-align: center; font-weight: 700; color: #fff; }
+  .not-run { text-align: center; color: #999; }
+</style>
 </head>
 <body>
-  <h1>Commit Decomposition Benchmark</h1>
-  <p>Report generation coming soon.</p>
+<h1>Commit Curation Benchmark Report</h1>
+<h2>Coverage Summary</h2>
+<table>
+<tr><th>Tool</th><th>s01_easy</th></tr>
+<tr><td>mock_one_big_commit</td><td class="cov" style="background:#f44336">0%</td></tr>
+<tr><td>mock_perfect</td><td class="cov" style="background:#4caf50">100%</td></tr>
+<tr><td>mock_wrong_split</td><td class="cov" style="background:#ff9800">50%</td></tr>
+</table>
+<h2>Detailed Results</h2>
+<h3>Session: baseline</h3>
+<table>
+<tr><th>Tool</th><th>Scenario</th><th>Coverage</th><th>Spurious</th><th>Δ Commits</th><th>Intended</th><th>Actual</th><th>Duration (ms)</th><th>Token In</th></tr>
+<tr><td>mock_one_big_commit</td><td>s01_easy</td><td class="cov" style="background:#f44336">0%</td><td>0</td><td>-1</td><td>2</td><td>1</td><td>58</td><td>—</td></tr>
+<tr><td>mock_perfect</td><td>s01_easy</td><td class="cov" style="background:#4caf50">100%</td><td>0</td><td>0</td><td>2</td><td>2</td><td>104</td><td>—</td></tr>
+<tr><td>mock_wrong_split</td><td>s01_easy</td><td class="cov" style="background:#ff9800">50%</td><td>1</td><td>0</td><td>2</td><td>2</td><td>106</td><td>—</td></tr>
+</table>
 </body>
 </html>

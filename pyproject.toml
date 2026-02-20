@@ -11,6 +11,10 @@ dependencies = [
 
 [tool.pdm]
 
+[tool.setuptools.packages.find]
+include = ["harness*"]
+
 [project.scripts]
 benchmark-run = "harness.runner:app"
 benchmark-eval = "harness.evaluator:app"
+benchmark-report = "harness.reporter:app"
